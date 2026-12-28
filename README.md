@@ -64,5 +64,103 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DFS Studio is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://dfs.studio/
+DFS Studio provides a free lineup optimizer for daily fantasy sports platforms such as DraftKings and FanDuel. Users can build up to 20 lineups per week without needing an account, with access to tools for creating locks, caps, and custom strategies across NFL, NBA, NHL, CBB, MMA, PGA, and more. The service emphasizes ease of use, offering a web‑based interface and downloadable optimizers, targeting fantasy sports enthusiasts seeking to maximize their chances of winning without paying for premium services.
+
+**Areas:** Company · FantasySports · Optimizer · FreeTool · DraftKings · FanDuel
+
+## DFS Studio on APIs.io
+
+Everything profiled for DFS Studio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dfs-studio/](https://apis.io/providers/dfs-studio/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [DFS Studio API](https://apis.io/apis/dfs-studio/dfs-studio-api/) — Build DraftKings and FanDuel lineups free in DFS Studio. Start without an account, then sign up for 3 slates a week and CSV downloads.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [DFS Studio Domain Security](https://apis.io/security/dfs-studio/dfs-studio-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://dfs.studio/)
+- [Getting started](https://dfs.studio/help/getting-started)
+- [Sign up](https://dfs.studio/signup)
+- [Support](https://dfs.studio/help)
+- [Terms of service](https://dfs.studio/terms)
+- [Privacy policy](https://dfs.studio/privacy)
+
+## API Evangelist rating
+
+**Kin Score 15.2** — emerging · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.3 |
+| Access clarity | 27.7 |
+
+**Agent readiness 21.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 15.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dfs-studio/](https://apis.io/providers/dfs-studio/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for DFS Studio: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/dfs-studio/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
